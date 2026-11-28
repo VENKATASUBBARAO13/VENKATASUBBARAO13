@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="/">[
-    <img src="https://img.shields.io/badge/🌐_Portfolio-V](https://www.venkatasubbarao.online/)isit_Website-2563EB?style=for-the-badge" />
+  <a href="https://venkata-subbarao-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2563EB?style=for-the-badge" />
   </a>
-  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao">
+  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:venkatasubbarao1305@gmail.com">
