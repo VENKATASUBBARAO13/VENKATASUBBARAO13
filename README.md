@@ -23,7 +23,7 @@
 
 ### About me
 
-I'm an aspiring Cloud & DevOps Engineer with a background in Computer Science and Engineering. I enjoy building AWS infrastructure, automating deployments, and understanding how applications behave across networking, security, and monitoring layers.
+I'm a 2026 B.Tech graduate in Computer Science and Engineering and an aspiring Cloud & DevOps Engineer. I enjoy building AWS infrastructure, automating deployments, and understanding how applications behave across networking, security, and monitoring layers.
 
 My repositories document hands-on projects and learning labs, from multi-tier AWS deployments and modular Terraform infrastructure to CI/CD pipelines and incident alerting.
 
