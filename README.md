@@ -1,8 +1,16 @@
-<h1 align="center">Venkata Subbarao</h1>
+<p align="center">
+  <img src="./assets/cloud-devops-banner.svg" width="100%" alt="Venkata Subbarao — Aspiring AWS Cloud Engineer, DevOps Engineer and Cloud Architect" />
+</p>
 
 <p align="center">
-  <strong>Cloud & DevOps Engineering</strong><br />
-  AWS · Infrastructure as Code · CI/CD · Observability
+  <a href="https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project"><img src="https://skillicons.dev/icons?i=aws" width="46" alt="AWS" /></a>
+  <a href="https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project"><img src="https://skillicons.dev/icons?i=terraform" width="46" alt="Terraform" /></a>
+  <img src="https://skillicons.dev/icons?i=docker" width="46" alt="Docker" />
+  <a href="https://github.com/VENKATASUBBARAO13/EKS-Terraform"><img src="https://skillicons.dev/icons?i=kubernetes" width="46" alt="Kubernetes" /></a>
+  <a href="https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice"><img src="https://skillicons.dev/icons?i=jenkins" width="46" alt="Jenkins" /></a>
+  <a href="https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment"><img src="https://skillicons.dev/icons?i=githubactions" width="46" alt="GitHub Actions" /></a>
+  <a href="https://github.com/VENKATASUBBARAO13/linux-for-beginners"><img src="https://skillicons.dev/icons?i=linux" width="46" alt="Linux" /></a>
+  <a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=grafana" width="46" alt="Grafana" /></a>
 </p>
 
 <p align="center">
