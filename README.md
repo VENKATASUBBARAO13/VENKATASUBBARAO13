@@ -75,6 +75,10 @@ Amrita Sai Institute of Science and Technology, Paritala, Andhra Pradesh
 
 Cloud infrastructure, DevOps automation, networking, security and observability.
 
+#### Target roles
+
+Junior Cloud Engineer · AWS Cloud Engineer (Entry-Level) · Cloud Support Engineer · Junior DevOps Engineer
+
 [View my portfolio](https://www.venkatasubbarao.online/) · [Connect on LinkedIn](https://www.linkedin.com/in/ventrapragada-venkata-subbarao/)
 
 </details>
