@@ -48,35 +48,13 @@ My repositories document hands-on projects and learning labs, from multi-tier AW
 
 ### Featured projects
 
-#### [AWS E-Commerce Application Deployment](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS)
-
-Application hosting, RDS connectivity, load balancing, HTTPS and cloud security.
-
-<img src="https://skillicons.dev/icons?i=aws" width="20" height="20" alt="AWS" /> <img src="./assets/rds.svg" width="20" height="20" alt="Amazon RDS" /> &nbsp; `EC2` `RDS` `ALB` `Route 53` `WAF`
-
-#### [Modular Three-Tier AWS Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project)
-
-Reusable Terraform modules for networking, compute, database and environment separation.
-
-<img src="https://skillicons.dev/icons?i=terraform" width="20" height="20" alt="Terraform" /> <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" alt="AWS" /> &nbsp; `Terraform` `VPC` `ASG` `RDS`
-
-#### [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project)
-
-Infrastructure metrics, dashboards, alert rules and incident testing.
-
-<img src="https://skillicons.dev/icons?i=prometheus" width="20" height="20" alt="Prometheus" /> <img src="https://skillicons.dev/icons?i=grafana" width="20" height="20" alt="Grafana" /> &nbsp; `Prometheus` `Grafana` `CloudWatch` `PagerDuty`
-
-#### [AWS Full-Stack Web Application Deployment](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project)
-
-Three-tier application architecture with frontend, backend and database layers.
-
-<img src="https://skillicons.dev/icons?i=aws" width="20" height="20" alt="AWS" /> <img src="https://skillicons.dev/icons?i=mysql" width="20" height="20" alt="MySQL" /> &nbsp; `VPC` `EC2` `ALB` `MySQL`
-
-#### [AWS EC2 Log Automation & S3 Archival](https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project)
-
-Scheduled serverless log processing and centralized archival.
-
-<img src="https://skillicons.dev/icons?i=aws" width="20" height="20" alt="AWS" /> <img src="https://skillicons.dev/icons?i=py" width="20" height="20" alt="Python" /> &nbsp; `Lambda` `EventBridge` `CloudWatch Logs` `S3`
+| Project | Focus |
+| :--- | :--- |
+| [AWS E-Commerce Application Deployment](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) | Application hosting, RDS connectivity, load balancing, HTTPS and cloud security. <br /> <sub>`EC2` `RDS` `ALB` `Route 53` `WAF`</sub> |
+| [Modular Three-Tier AWS Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) | Reusable Terraform modules for networking, compute, database and environment separation. <br /> <sub>`Terraform` `VPC` `ASG` `RDS`</sub> |
+| [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) | Infrastructure metrics, dashboards, alert rules and incident testing. <br /> <sub>`Prometheus` `Grafana` `CloudWatch` `PagerDuty`</sub> |
+| [AWS Full-Stack Web Application Deployment](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) | Three-tier application architecture with frontend, backend and database layers. <br /> <sub>`VPC` `EC2` `ALB` `MySQL`</sub> |
+| [AWS EC2 Log Automation & S3 Archival](https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project) | Scheduled serverless log processing and centralized archival. <br /> <sub>`Lambda` `EventBridge` `CloudWatch Logs` `S3`</sub> |
 
 [Explore all repositories →](https://github.com/VENKATASUBBARAO13?tab=repositories)
 
