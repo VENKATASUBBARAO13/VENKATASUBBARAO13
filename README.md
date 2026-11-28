@@ -1,559 +1,135 @@
-<h1 align="center">Hi 👋, I'm Venkata Subbarao</h1>
-
-<h3 align="center">
-  ☁️ AWS Cloud Engineer | Cloud Computing | DevOps | Terraform | CI/CD
-</h3>
+<h1 align="center">Venkata Subbarao</h1>
 
 <p align="center">
-  Building and deploying AWS infrastructure, cloud applications, networking architectures,
-  monitoring solutions, automation workflows, and secure scalable environments through
-  hands-on projects.
+  <strong>Cloud & DevOps Engineering</strong><br />
+  AWS · Infrastructure as Code · CI/CD · Observability
 </p>
 
 <p align="center">
-  <a href="https://www.venkatasubbarao.online/">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2563EB?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:venkatasubbarao1305@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.venkatasubbarao.online/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:venkatasubbarao1305@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### About me
 
-🎓 Computer Science Engineering Graduate | Class of 2026
+I'm an aspiring Cloud & DevOps Engineer with a background in Computer Science and Engineering. I enjoy building AWS infrastructure, automating deployments, and understanding how applications behave across networking, security, and monitoring layers.
 
-☁️ Aspiring AWS Cloud Engineer focused on cloud infrastructure, networking, monitoring, security, automation, and scalable application deployment.
+My repositories document hands-on projects and learning labs, from multi-tier AWS deployments and modular Terraform infrastructure to CI/CD pipelines and incident alerting.
 
-🔭 Built and deployed multiple hands-on AWS projects covering application hosting, full-stack web application architecture, infrastructure monitoring, alerting, log automation, and cloud networking.
+**Open to:** AWS Cloud Engineer · Cloud Support Engineer · Junior DevOps Engineer opportunities.
 
-🌱 Currently strengthening my knowledge in:
+### Technology stack
 
-- AWS Cloud Architecture
-- Linux & Networking
-- Infrastructure Monitoring & Observability
-- Cloud Security & IAM
-- Automation & Event-Driven Services
-- DevOps Fundamentals
-- Terraform & Infrastructure as Code
-- CI/CD with GitHub Actions
-- Docker
+<!-- Linked icons open relevant repositories. Unlinked icons represent ongoing practice. -->
 
-💡 Interested in:
+| Area | Tools & technologies |
+| :--- | :--- |
+| Cloud & infrastructure | [<img src="https://skillicons.dev/icons?i=aws" height="38" alt="AWS" />](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) [<img src="https://skillicons.dev/icons?i=terraform" height="38" alt="Terraform" />](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) |
+| CI/CD & build tools | [<img src="https://skillicons.dev/icons?i=githubactions" height="38" alt="GitHub Actions" />](https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment) [<img src="https://skillicons.dev/icons?i=jenkins" height="38" alt="Jenkins" />](https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice) [<img src="https://skillicons.dev/icons?i=maven" height="38" alt="Maven" />](https://github.com/VENKATASUBBARAO13/maven-practice) <img src="https://skillicons.dev/icons?i=sonarqube" height="38" alt="SonarQube" /> |
+| Containers & orchestration | <img src="https://skillicons.dev/icons?i=docker" height="38" alt="Docker" /> [<img src="https://skillicons.dev/icons?i=kubernetes" height="38" alt="Kubernetes" />](https://github.com/VENKATASUBBARAO13/EKS-Terraform) |
+| Monitoring & observability | [<img src="https://skillicons.dev/icons?i=prometheus" height="38" alt="Prometheus" />](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) [<img src="https://skillicons.dev/icons?i=grafana" height="38" alt="Grafana" />](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) |
+| Systems & version control | [<img src="https://skillicons.dev/icons?i=linux" height="38" alt="Linux" />](https://github.com/VENKATASUBBARAO13/linux-for-beginners) [<img src="https://skillicons.dev/icons?i=bash" height="38" alt="Bash" />](https://github.com/VENKATASUBBARAO13/linux-for-beginners) [<img src="https://skillicons.dev/icons?i=git" height="38" alt="Git" />](https://github.com/VENKATASUBBARAO13/github-actions-tf-testing) [<img src="https://skillicons.dev/icons?i=github" height="38" alt="GitHub" />](https://github.com/VENKATASUBBARAO13?tab=repositories) |
+| Programming & databases | [<img src="https://skillicons.dev/icons?i=py" height="38" alt="Python" />](https://github.com/VENKATASUBBARAO13/python-fundamentals-programs) [<img src="https://skillicons.dev/icons?i=mysql" height="38" alt="MySQL" />](https://github.com/VENKATASUBBARAO13/MySQL-30-Days-Student-Management-System) [<img src="https://skillicons.dev/icons?i=flask" height="38" alt="Flask" />](https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment) [<img src="https://skillicons.dev/icons?i=django" height="38" alt="Django" />](https://github.com/VENKATASUBBARAO13/django-currency-converter) |
 
-- AWS Cloud Engineer
-- Cloud Support Engineer
-- Junior DevOps Engineer
-
-⚡ I enjoy learning by building real-world projects, troubleshooting infrastructure, and understanding how cloud technologies work together.
+<sub>Click a linked technology icon to explore the corresponding project or practice repository.</sub>
 
 ---
 
-## 🧩 Skills & Technologies — Click to Explore
+### Featured projects
 
-Each icon opens a repository where I used or practiced that technology. The icons link to real repositories, including hands-on CI/CD exercises (not presented as standalone projects).
+| Project | Focus |
+| :--- | :--- |
+| [AWS E-Commerce Application Deployment](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) | Application hosting, RDS connectivity, load balancing, HTTPS and cloud security. <br /> <sub>`EC2` `RDS` `ALB` `Route 53` `WAF`</sub> |
+| [Modular Three-Tier AWS Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) | Reusable Terraform modules for networking, compute, database and environment separation. <br /> <sub>`Terraform` `VPC` `ASG` `RDS`</sub> |
+| [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) | Infrastructure metrics, dashboards, alert rules and incident testing. <br /> <sub>`Prometheus` `Grafana` `CloudWatch` `PagerDuty`</sub> |
+| [AWS Full-Stack Web Application Deployment](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) | Three-tier application architecture with frontend, backend and database layers. <br /> <sub>`VPC` `EC2` `ALB` `MySQL`</sub> |
+| [AWS EC2 Log Automation & S3 Archival](https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project) | Scheduled serverless log processing and centralized archival. <br /> <sub>`Lambda` `EventBridge` `CloudWatch Logs` `S3`</sub> |
 
-### ☁️ AWS & Cloud
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="AWS" /><br /><sub><b>AWS</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="EC2" /><br /><sub><b>EC2</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-Three-Tier-Web-Application-Project"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="VPC" /><br /><sub><b>VPC</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-Three-Tier-Web-Application-Project"><img src="https://skillicons.dev/icons?i=mysql" width="55" height="55" alt="RDS" /><br /><sub><b>RDS</b></sub></a></td>
-</tr>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="S3" /><br /><sub><b>S3</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/testing-GitHub-OIDC"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="IAM" /><br /><sub><b>IAM</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="Lambda" /><br /><sub><b>Lambda</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="Route 53" /><br /><sub><b>Route 53</b></sub></a></td>
-</tr>
-</table>
-
-### ⚙️ DevOps & Deployment
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-actions-tf-testing"><img src="https://skillicons.dev/icons?i=git" width="55" height="55" alt="Git" /><br /><sub><b>Git</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-actions-tf-testing"><img src="https://skillicons.dev/icons?i=github" width="55" height="55" alt="GitHub" /><br /><sub><b>GitHub</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-actions-tf-testing"><img src="https://skillicons.dev/icons?i=githubactions" width="55" height="55" alt="GitHub Actions" /><br /><sub><b>GitHub Actions</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-actions-tf-testing"><img src="https://skillicons.dev/icons?i=terraform" width="55" height="55" alt="Terraform" /><br /><sub><b>Terraform</b></sub></a></td>
-</tr>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-actions-tf-testing"><img src="https://skillicons.dev/icons?i=githubactions" width="55" height="55" alt="CI/CD" /><br /><sub><b>CI/CD</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/testing-GitHub-OIDC"><img src="https://skillicons.dev/icons?i=githubactions" width="55" height="55" alt="OIDC" /><br /><sub><b>OIDC</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/github-action-runner-test"><img src="https://skillicons.dev/icons?i=githubactions" width="55" height="55" alt="Self-hosted Runner" /><br /><sub><b>Self-hosted Runner</b></sub></a></td>
-</tr>
-</table>
-
-### 📊 Monitoring & Observability
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=prometheus" width="55" height="55" alt="Prometheus" /><br /><sub><b>Prometheus</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=grafana" width="55" height="55" alt="Grafana" /><br /><sub><b>Grafana</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="CloudWatch" /><br /><sub><b>CloudWatch</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="PagerDuty" /><br /><sub><b>PagerDuty</b></sub></a></td>
-</tr>
-</table>
-
-### 💻 Programming & Tools
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project"><img src="https://skillicons.dev/icons?i=py" width="55" height="55" alt="Python" /><br /><sub><b>Python</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=linux" width="55" height="55" alt="Linux" /><br /><sub><b>Linux</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-Three-Tier-Web-Application-Project"><img src="https://skillicons.dev/icons?i=mysql" width="55" height="55" alt="MySQL" /><br /><sub><b>MySQL</b></sub></a></td>
-<td align="center" width="25%"><a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=bash" width="55" height="55" alt="Bash" /><br /><sub><b>Bash</b></sub></a></td>
-</tr>
-</table>
-
-### 🐳 Docker
-
-<img src="https://skillicons.dev/icons?i=docker" width="55" height="55" alt="Docker" />
-
-*Docker is part of my hands-on learning. I’ll link this icon to a Docker repository when I publish one that demonstrates its use.*
+[Explore all repositories →](https://github.com/VENKATASUBBARAO13?tab=repositories)
 
 ---
 
-## ☁️ AWS & Cloud Skills
-
-### AWS Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws" />
-</p>
-
-- Amazon EC2
-- Amazon VPC
-- Amazon S3
-- AWS IAM
-- Amazon RDS
-- Elastic Load Balancing (ALB)
-- Auto Scaling Groups
-- Amazon CloudWatch
-- Amazon Route 53
-- AWS Certificate Manager (ACM)
-- AWS WAF
-- AWS Lambda
-- Amazon EventBridge
-- NAT Gateway
-- Internet Gateway
-- AMIs
-
-### Networking & Infrastructure
-
-- VPC Design
-- CIDR & Subnetting
-- Public & Private Subnets
-- Multi-AZ Architecture
-- Route Tables
-- Internet Gateway
-- NAT Gateway
-- Security Groups
-- Bastion Hosts
-- Application Load Balancers
-- Target Groups
-- Health Checks
-- Path-Based Routing
-- Host-Based Routing
-- Weighted Target Groups
-- Sticky Sessions
-- Cross-AZ Load Balancing
-- Auto Scaling
-- Route 53 DNS
-
-### Monitoring & Observability
-
-- Amazon CloudWatch
-- CloudWatch Metrics
-- CloudWatch Logs
-- CloudWatch Alarms
-- Prometheus
-- Grafana
-- Node Exporter
-- Infrastructure Monitoring
-- Alerting
-- PagerDuty
-- Incident Testing
-- Metrics Visualization
-
-### Automation & Serverless
-
-- AWS Lambda
-- Amazon EventBridge
-- Boto3
-- CloudWatch Logs
-- S3 Log Archival
-- Event-Driven Automation
-- Serverless Automation
-
-### DevOps & Infrastructure as Code
-
-<p>
-  <img src="https://skillicons.dev/icons?i=terraform,docker,githubactions,git,github" />
-</p>
-
-- **Infrastructure as Code (IaC):** Terraform
-- **CI/CD:** GitHub Actions, CI/CD Pipelines
-- **GitHub Actions:** OIDC Authentication, Self-Hosted Runners
-- **Containerization:** Docker, Dockerfiles, Images, Containers, Port Mapping
-- **Version Control:** Git & GitHub
-- **Automation:** Infrastructure Provisioning, Deployment Workflows
-
-### Programming & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,bash,linux" />
-</p>
-
-- Python
-- SQL & MySQL
-- Linux
-- Bash / Shell Scripting
-- REST APIs
-- Flask
-- Django
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,terraform,docker,githubactions" />
-</p>
+### Explore my profile
 
-- Git & GitHub
-- VS Code
-- Terraform
-- Docker
-- GitHub Actions
-- AWS Management Console
+<details>
+<summary><b>📄 Education &amp; Resume</b></summary>
 
----
+#### Education
 
-# 🚀 Featured AWS Projects
+**B.Tech — Computer Science and Engineering**  
+Amrita Sai Institute of Science and Technology, Paritala, Andhra Pradesh  
+2022 – 2026
 
-## 🛒 1. AWS E-Commerce Application Deployment
+#### Areas of interest
 
-A hands-on AWS deployment project focused on hosting, networking, security, HTTPS, load balancing, database connectivity, and production-style application deployment.
+Cloud infrastructure, DevOps automation, networking, security and observability.
 
-### AWS Technologies
+[View my portfolio](https://www.venkatasubbarao.online/) · [Connect on LinkedIn](https://www.linkedin.com/in/ventrapragada-venkata-subbarao/)
 
-`EC2` `VPC` `RDS` `ALB` `S3` `IAM` `Route 53` `ACM`
+</details>
 
-`AWS WAF` `CloudWatch` `Lambda` `EventBridge` `Security Groups`
-
-### Key Work
-
-- Deployed an e-commerce application on AWS infrastructure.
-- Configured EC2 instances for application hosting.
-- Designed AWS networking using VPC and subnets.
-- Configured Application Load Balancer and Target Groups.
-- Connected the application to Amazon RDS MySQL.
-- Configured Route 53 for custom domain access.
-- Enabled HTTPS using AWS Certificate Manager.
-- Configured AWS WAF for web application protection.
-- Configured IAM roles and permissions.
-- Used Amazon S3 for cloud storage.
-- Used CloudWatch for infrastructure monitoring.
-- Worked with Lambda and EventBridge for automation.
-- Troubleshot application, networking, and infrastructure issues.
+<details>
+<summary><b>☁️ AWS &amp; Cloud Infrastructure</b></summary>
 
-### GitHub Repository
+| Domain | Hands-on exposure |
+| :--- | :--- |
+| Compute & scaling | EC2, AMIs, launch templates, Auto Scaling Groups, Application Load Balancer, target groups, health checks |
+| Networking | VPC, CIDR, public/private subnets, multi-AZ design, route tables, Internet Gateway, NAT Gateway, bastion hosts, Route 53 |
+| Storage & databases | S3, RDS MySQL |
+| Security | IAM roles and policies, security groups, ACM, HTTPS, AWS WAF |
+| Serverless & automation | Lambda, EventBridge, Python, Boto3 |
+| Observability | CloudWatch metrics, logs and alarms, Prometheus, Grafana, Node Exporter, Alertmanager, PagerDuty |
 
-🔗 https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS
-
----
-
-## 📊 2. AWS EC2 Monitoring & Alerting Project
-
-A hands-on infrastructure monitoring project using Prometheus, Grafana, Node Exporter, CloudWatch, Alertmanager, and PagerDuty.
-
-### Technologies
-
-`AWS EC2` `Prometheus` `Grafana` `Node Exporter`
-
-`CloudWatch` `Alertmanager` `PagerDuty`
-
-### Architecture
-
-```text
-                         AWS Cloud / VPC
+</details>
 
- ┌─────────────────────┐          ┌──────────────────────────────┐
- │    Monitored EC2    │          │       Monitoring EC2         │
- │                     │          │                              │
- │ Linux Server        │          │ Prometheus :9090             │
- │       │             │          │      │                       │
- │ Node Exporter :9100 │─────────▶│      ├── Alert Rules         │
- │                     │ /metrics  │      │        │              │
- └─────────────────────┘          │      ▼        ▼              │
-                                  │ Alertmanager  Grafana :3000  │
-                                  │      │        │      │       │
-                                  └──────┼────────┼──────┼───────┘
-                                         │        │      │
-                                         ▼        │      ▼
-                                     PagerDuty    │  CloudWatch
-                                                  │
-                                                  ▼
-                                            AWS Metrics
-```
-
-### Key Work
-
-- Installed and configured Node Exporter.
-- Configured Prometheus scraping.
-- Monitored Linux EC2 infrastructure.
-- Created Prometheus alert rules.
-- Configured `InstanceDown` alert.
-- Configured high CPU and high disk alerts.
-- Built Grafana monitoring dashboards.
-- Added Prometheus as a Grafana data source.
-- Added CloudWatch as an additional data source.
-- Tested infrastructure metrics.
-- Simulated infrastructure failure by stopping Node Exporter.
-- Verified target health changes in Prometheus.
-- Triggered PagerDuty incidents.
-- Verified alert resolution and recovery.
-- Practiced monitoring troubleshooting and incident handling.
-
-### GitHub Repository
-
-🔗 https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project
-
----
-
-## 🏗️ 3. AWS Full-Stack Web Application Deployment
-
-A hands-on AWS full-stack web application deployment demonstrating separation of the presentation, application, and database layers.
-
-### Architecture
-
-```text
-                         Users
-                           │
-                           ▼
-                   Route 53 / Domain
-                           │
-                           ▼
-              Application Load Balancer
-                           │
-              ┌────────────┴────────────┐
-              │                         │
-              ▼                         ▼
-       Frontend EC2                Backend EC2
-       Presentation               Application
-       Layer                      Layer
-                                      │
-                                      ▼
-                               Amazon RDS MySQL
-                                  Data Layer
-```
-
-### AWS Technologies
-
-`VPC` `EC2` `RDS` `ALB` `Auto Scaling`
-
-`Route 53` `IAM` `Security Groups` `NAT Gateway`
-
-### Key Work
-
-- Designed an AWS full-stack web application architecture.
-- Created VPC networking and subnet architecture.
-- Configured public and private subnets.
-- Deployed frontend and backend components on EC2.
-- Configured Application Load Balancers.
-- Configured Target Groups and health checks.
-- Connected backend application to Amazon RDS MySQL.
-- Configured Route 53 custom domain access.
-- Applied Security Groups between application layers.
-- Practiced scalable and highly available architecture concepts.
-- Tested application CRUD operations.
-- Validated frontend, backend, ALB, and RDS connectivity.
-
-### GitHub Repository
-
-🔗 https://github.com/VENKATASUBBARAO13/AWS-Three-Tier-Web-Application-Project
-
----
-
-## 📦 4. AWS EC2 Log Automation & S3 Archival Project
-
-A serverless AWS log automation project that collects EC2 logs through CloudWatch and automates log processing and archival using Lambda, EventBridge, and Amazon S3.
-
-### Architecture
-
-```text
-Amazon EC2
-    │
-    ▼
-CloudWatch Agent
-    │
-    ▼
-CloudWatch Logs
-    │
-    ▼
-AWS Lambda
-    ▲
-    │
-EventBridge
-    │
-    ▼
-Amazon S3
-    │
-    ▼
-Log Archive
-```
-
-### AWS Technologies
-
-`EC2` `CloudWatch` `CloudWatch Logs` `Lambda`
-
-`EventBridge` `S3` `IAM` `Python` `Boto3`
-
-### Key Work
-
-- Created an EC2-based log collection workflow.
-- Installed and configured the CloudWatch Agent.
-- Collected EC2 log files into CloudWatch Logs.
-- Created CloudWatch Log Groups and Log Streams.
-- Configured IAM permissions for AWS services.
-- Created an S3 bucket for centralized log archival.
-- Configured S3 bucket policies.
-- Used Lambda for serverless log automation.
-- Configured EventBridge for scheduled automation.
-- Tested log processing and S3 archival.
-- Verified uploaded and downloaded log files.
-- Practiced event-driven cloud automation.
-
-### GitHub Repository
-
-🔗 https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project
-
----
-
-# 🧰 DevOps & Cloud Hands-On Experience
-
-### AWS Infrastructure
-
-- EC2 provisioning and configuration
-- VPC and subnet design
-- Public and private networking
-- CIDR and subnetting
-- Internet Gateway
-- NAT Gateway
-- Route Tables
-- Security Groups
-- Bastion Host architecture
-- Application Load Balancer
-- Target Groups
-- Health Checks
-- Auto Scaling Groups
-- Launch Templates
-- AMIs
-- Route 53
-- ACM and HTTPS
-- AWS WAF
-
-### Monitoring & Observability
-
-- CloudWatch
-- CloudWatch Logs
-- CloudWatch Metrics
-- Prometheus
-- Grafana
-- Node Exporter
-- Alert Rules
-- Alertmanager
-- PagerDuty
-- Infrastructure Monitoring
-- Incident Testing
-- Troubleshooting
-
-### Automation
-
-- AWS Lambda
-- EventBridge
-- Boto3
-- Serverless Automation
-- Log Processing
-- S3 Archival
-
-### DevOps Fundamentals
-
-- Linux administration
-- Git & GitHub
-- Terraform Infrastructure as Code (IaC)
-- GitHub Actions CI/CD Pipelines
-- GitHub Actions OIDC Authentication
-- GitHub Actions Self-Hosted Runners
-- Docker Fundamentals
-- Dockerfiles, Images & Container Management
-- Application deployment
-- Infrastructure troubleshooting
-- Cloud security fundamentals
-- IAM
-- Automation fundamentals
-
----
-
-# 📚 Certifications & Learning
+<details>
+<summary><b>⚙️ DevOps &amp; CI/CD Practice</b></summary>
+
+These repositories document hands-on learning exercises and deployment workflows.
+
+| Repository | What I practiced |
+| :--- | :--- |
+| [Python Application Deployment](https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment) | Terraform, GitHub Actions, public/private EC2 deployments, SSH, bastion host and SSM |
+| [GitHub Actions + Terraform](https://github.com/VENKATASUBBARAO13/github-actions-tf-testing) | Infrastructure automation workflows |
+| [GitHub OIDC](https://github.com/VENKATASUBBARAO13/testing-GitHub-OIDC) | Federated AWS authentication |
+| [Self-hosted GitHub Actions Runner](https://github.com/VENKATASUBBARAO13/github-action-runner-test) | Runner setup and workflow execution |
+| [Jenkins Controller–Agent](https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice) | Distributed builds, pipelines and troubleshooting |
+| [Apache Maven](https://github.com/VENKATASUBBARAO13/maven-practice) | Build lifecycle, dependencies and Java application artifacts |
+| [Amazon EKS](https://github.com/VENKATASUBBARAO13/EKS-Terraform) | Kubernetes cluster upgrade notes |
+
+Also practicing Docker (Dockerfiles, images, containers and port mapping) and SonarQube code quality analysis.
+
+</details>
+
+<details>
+<summary><b>🎓 Certifications &amp; Learning</b></summary>
 
 - Microsoft Azure Fundamentals
 - Microsoft Introduction to AI
-- Google: Innovating With Google Cloud AI
+- Google — Innovating with Google Cloud AI
 - TCS iON Career Edge – Young Professional
-- GeeksforGeeks Python Programming
-- Tata Data Visualisation – Forage
-- Tata GenAI Powered Data Analytics – Forage
+- GeeksforGeeks — Python Programming
+- Tata Data Visualisation — Forage
+- Tata GenAI Powered Data Analytics — Forage
 
----
+</details>
 
-# 🎯 Currently Working On
+<details>
+<summary><b>🎯 Current Focus</b></summary>
 
-- Strengthening AWS core services and cloud architecture.
-- Practicing Linux administration and networking.
-- Building real-world AWS infrastructure projects.
-- Improving monitoring and observability skills.
-- Practicing Terraform, GitHub Actions CI/CD, and Docker.
-- Improving cloud security and IAM knowledge.
-- Practicing infrastructure troubleshooting and automation.
-- Preparing for AWS Cloud Engineer and Cloud Support Engineer roles.
+- Modular and reusable AWS infrastructure with Terraform.
+- Automated build and deployment workflows using Jenkins and GitHub Actions.
+- Docker containerization and Kubernetes fundamentals.
+- Secure cloud networking, IAM and infrastructure troubleshooting.
+- Monitoring, alerting and practical cloud operations.
 
----
-
-# 📫 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://venkata-subbarao-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" />
-  </a>
-
-  <a href="mailto:venkatasubbarao1305@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-🐙 GitHub: https://github.com/VENKATASUBBARAO13
+</details>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VENKATASUBBARAO13&label=Profile+Views&color=2563EB&style=for-the-badge" />
-</p>
-
-<h3 align="center">
-  ☁️ Learning. Building. Deploying. Monitoring. Automating. Troubleshooting. Growing. 🚀
-</h3>
-
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile! ⭐
+  <sub>Building practical cloud infrastructure, one project at a time.</sub>
 </p>
