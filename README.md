@@ -50,6 +50,7 @@ My repositories document hands-on projects and learning labs, from multi-tier AW
 
 | Project | Focus |
 | :--- | :--- |
+| [Kubernetes E-Commerce Microservices Deployment](https://github.com/VENKATASUBBARAO13/kubernetes-ecommerce-microservices-deployment) | Automated AWS EKS infrastructure, container builds, GitOps deployment, metrics monitoring and centralized logging. <br /> <sub>`EKS` `Terraform` `Docker` `ECR` `GitHub Actions` `Argo CD` `RDS` `Prometheus` `Grafana` `EFK`</sub> |
 | [AWS E-Commerce Application Deployment](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) | Application hosting, RDS connectivity, load balancing, HTTPS and cloud security. <br /> <sub>`EC2` `RDS` `ALB` `Route 53` `WAF`</sub> |
 | [Modular Three-Tier AWS Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) | Reusable Terraform modules for networking, compute, database and environment separation. <br /> <sub>`Terraform` `VPC` `ASG` `RDS`</sub> |
 | [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) | Infrastructure metrics, dashboards, alert rules and incident testing. <br /> <sub>`Prometheus` `Grafana` `CloudWatch` `PagerDuty`</sub> |
