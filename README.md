@@ -1,177 +1,176 @@
 <p align="center">
-  <img src="./assets/cloud-devops-banner.svg" width="100%" alt="Venkata Subbarao — Aspiring Cloud &amp; DevOps Engineer — AWS, Google Cloud and Azure" />
+  <img src="./assets/cloud-devops-banner.svg" width="100%" alt="Venkata Subbarao — AWS, Google Cloud and Azure — Cloud and DevOps Engineering" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project"><img src="https://skillicons.dev/icons?i=aws" width="46" alt="AWS" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/azure-terraform-practice"><img src="https://skillicons.dev/icons?i=azure" width="46" alt="Microsoft Azure" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment"><img src="https://skillicons.dev/icons?i=gcp" width="46" alt="Google Cloud" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project"><img src="https://skillicons.dev/icons?i=terraform" width="46" alt="Terraform" /></a>
-  <img src="https://skillicons.dev/icons?i=docker" width="46" alt="Docker" />
-  <a href="https://github.com/VENKATASUBBARAO13/EKS-Terraform"><img src="https://skillicons.dev/icons?i=kubernetes" width="46" alt="Kubernetes" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice"><img src="https://skillicons.dev/icons?i=jenkins" width="46" alt="Jenkins" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment"><img src="https://skillicons.dev/icons?i=githubactions" width="46" alt="GitHub Actions" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/linux-for-beginners"><img src="https://skillicons.dev/icons?i=linux" width="46" alt="Linux" /></a>
-  <a href="https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project"><img src="https://skillicons.dev/icons?i=grafana" width="46" alt="Grafana" /></a>
+  <a href="https://www.venkatasubbarao.online/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore_my_work-0d6efd?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:venkatasubbarao1305@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_hello-364152?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center"><strong>Cloud infrastructure · DevOps automation · Containers · Observability</strong></p>
+<p align="center"><sub>2026 Computer Science Engineering graduate · India · Open to entry-level Cloud, DevOps and Cloud Support roles</sub></p>
+
+---
+
+## ◉ About me
+
+I'm **Venkata Subbarao**, a Computer Science Engineering graduate who builds and documents hands-on cloud and DevOps projects. My strongest experience is with **AWS and Terraform**; I've also worked on a **GCP full-stack deployment** and maintain practical **Google Cloud and Azure infrastructure labs**.
+
+I enjoy connecting the whole deployment lifecycle: **infrastructure → CI/CD → containers → networking → monitoring**, then troubleshooting when things do not work as expected.
+
+<table><tr>
+<td width="33%" align="center"><strong>☁️ CLOUD</strong><br/><sub>AWS · GCP · Azure</sub></td>
+<td width="34%" align="center"><strong>⚙️ DELIVERY</strong><br/><sub>Terraform · CI/CD · GitOps</sub></td>
+<td width="33%" align="center"><strong>📈 OPERATIONS</strong><br/><sub>Linux · Monitoring · Troubleshooting</sub></td>
+</tr></table>
+
+## ◉ Technology toolkit
+
+> A visual overview of the technologies I have used in projects or hands-on labs—not a claim of equal proficiency in every tool.
+
+### Cloud & infrastructure
+
+<p>
+  <a href="https://github.com/VENKATASUBBARAO13/AWS-DevOps-Deployment-Automation"><img src="https://skillicons.dev/icons?i=aws" height="47" alt="AWS" /></a>&nbsp;
+  <a href="https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment"><img src="https://skillicons.dev/icons?i=gcp" height="47" alt="Google Cloud" /></a>&nbsp;
+  <a href="https://github.com/VENKATASUBBARAO13/azure-terraform-practice"><img src="https://skillicons.dev/icons?i=azure" height="47" alt="Microsoft Azure" /></a>&nbsp;
+  <a href="https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project"><img src="https://skillicons.dev/icons?i=terraform" height="47" alt="Terraform" /></a>&nbsp;
+  <a href="https://github.com/VENKATASUBBARAO13/linux-for-beginners"><img src="https://skillicons.dev/icons?i=linux" height="47" alt="Linux" /></a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=bash" height="47" alt="Bash" />
+</p>
+
+`EC2` `VPC` `IAM` `ALB` `ASG` `RDS` `Lambda` `S3` `CloudFront` · `Compute Engine` `Cloud SQL` `GKE` `Cloud NAT` · `Azure VNet` `AKS` `App Service`
+
+### Containers, CI/CD & GitOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins,git,github,maven" height="47" alt="Docker, Kubernetes, GitHub Actions, Jenkins, Git, GitHub and Maven" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" height="47" alt="Argo CD" />&nbsp;
+  <img src="./assets/sonarqube.svg" height="47" alt="SonarQube" />
+</p>
+
+`Docker Compose` `Amazon EKS` `Google Kubernetes Engine` `Azure Kubernetes Service` `GitHub OIDC` `Amazon ECR` `Argo CD`
+
+### Monitoring, systems & development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx,py,mysql,java,html,css" height="47" alt="Prometheus, Grafana, Nginx, Python, MySQL, Java, HTML and CSS" />
+</p>
+
+`CloudWatch` `Node Exporter` `PagerDuty` `EFK logging` `Flask` `Git` `Linux` `Networking`
+
+---
+
+## ◉ Featured engineering projects
+
+<p><sub>Selected implementation-focused repositories. Open a card to view its code, diagrams and documentation.</sub></p>
+
+<table>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/VENKATASUBBARAO13/AWS-DevOps-Deployment-Automation"><img src="./assets/foodrush.svg" width="100%" alt="FoodRush — AWS DevOps Deployment Automation" /></a>
+<br/><strong>FoodRush · AWS Deployment Automation</strong><br/><sub>Infrastructure provisioning, CI/CD, container delivery, code analysis and monitoring.</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/AWS-DevOps-Deployment-Automation">View repository ↗</a>
+</td><td width="50%" valign="top">
+<a href="https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment"><img src="./assets/playvault.svg" width="100%" alt="PlayVault — Google Cloud Full-Stack Deployment" /></a>
+<br/><strong>PlayVault · GCP Full-Stack Deployment</strong><br/><sub>Compute Engine, Flask, Nginx, Cloud SQL, regional load balancing and tested MIG scale-out.</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment">View repository ↗</a>
+</td></tr>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/VENKATASUBBARAO13/kubernetes-ecommerce-microservices-deployment"><img src="./assets/eks.svg" width="100%" alt="AWS EKS Kubernetes Microservices" /></a>
+<br/><strong>E-Commerce Microservices · AWS EKS</strong><br/><sub>Terraform, Kubernetes, GitHub Actions, Argo CD, metrics and logging.</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/kubernetes-ecommerce-microservices-deployment">View repository ↗</a>
+</td><td width="50%" valign="top">
+<a href="https://github.com/VENKATASUBBARAO13/AWS-Serverless-Ecommerce-Project"><img src="./assets/cloudcart.svg" width="100%" alt="CloudCart — AWS Serverless E-Commerce" /></a>
+<br/><strong>CloudCart · AWS Serverless</strong><br/><sub>CloudFront and S3 frontend with API Gateway, Lambda, DynamoDB and Terraform.</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/AWS-Serverless-Ecommerce-Project">View repository ↗</a>
+</td></tr>
+</table>
+
+### More cloud and DevOps builds
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [Modular AWS Three-Tier Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) | Reusable Terraform networking, compute, load balancing and database modules |
+| [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) | Prometheus, Grafana, CloudWatch, alerting and incident testing |
+| [AWS E-Commerce with RDS](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) | EC2, RDS MySQL, ALB and secure application networking |
+| [AWS Full-Stack Application](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) | Frontend, backend and database deployment on AWS |
+| [Log Automation & S3 Archival](https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project) | Lambda, EventBridge, CloudWatch Logs and Amazon S3 |
+
+<p align="right"><a href="https://github.com/VENKATASUBBARAO13?tab=repositories"><strong>Explore all repositories →</strong></a></p>
+
+---
+
+## ◉ Multi-cloud experience
+
+<table>
+<tr><td width="33%" valign="top">
+<h3>🟠 AWS</h3>
+<strong>Primary focus</strong><br/><br/>
+<sub>Networking · Compute · EKS · RDS · Serverless · CI/CD · Monitoring</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/AWS-DevOps-Deployment-Automation">AWS DevOps project ↗</a>
+</td><td width="34%" valign="top">
+<h3>🔵 Google Cloud</h3>
+<strong>Deployment + labs</strong><br/><br/>
+<sub>Compute Engine · Cloud SQL · Load Balancing · MIG · GKE · IAM · Cloud Run practice</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment">GCP full-stack project ↗</a>
+</td><td width="33%" valign="top">
+<h3>🔷 Microsoft Azure</h3>
+<strong>Infrastructure labs</strong><br/><br/>
+<sub>Terraform · Virtual Machines · VNet · NSG · VMSS · AKS · App Service · Functions</sub><br/><br/>
+<a href="https://github.com/VENKATASUBBARAO13/azure-terraform-practice">Azure Terraform labs ↗</a>
+</td></tr>
+</table>
+
+### Google Cloud & Azure practice
+
+| Google Cloud | Microsoft Azure |
+| :--- | :--- |
+| [GKE + Terraform](https://github.com/VENKATASUBBARAO13/gke-terraform-deployment) | [AKS + Terraform](https://github.com/VENKATASUBBARAO13/aks-terraform-deployment) |
+| [Infrastructure practice](https://github.com/VENKATASUBBARAO13/gcp-terraform-practice) | [Infrastructure practice](https://github.com/VENKATASUBBARAO13/azure-terraform-practice) |
+| [Cloud Run Flask lab](https://github.com/VENKATASUBBARAO13/gcp-cloud-run-deployment) | [App Service lab](https://github.com/VENKATASUBBARAO13/azure-app-service-deployment) |
+| [IAM practice](https://github.com/VENKATASUBBARAO13/gcp-iam-practice) | [Azure Functions lab](https://github.com/VENKATASUBBARAO13/azure-function-practice) |
+
+<sub>Some labs use instructor-provided starting materials. Projects and labs represent practical learning, not production employment experience.</sub>
+
+---
+
+## ◉ How I approach delivery
+
+```mermaid
+flowchart LR
+    A[Plan] --> B[Provision]
+    B --> C[Build & Test]
+    C --> D[Deploy]
+    D --> E[Observe]
+    E --> F[Troubleshoot]
+    F --> B
+```
+
+**Workflows I practice:** Terraform IaC · GitHub Actions / Jenkins CI/CD · Docker builds · Kubernetes deployments · Argo CD GitOps · Prometheus / Grafana monitoring.
+
+### Other practical work
+
+[GitHub OIDC](https://github.com/VENKATASUBBARAO13/testing-GitHub-OIDC) · [Jenkins Controller–Agent](https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice) · [Self-hosted Actions Runner](https://github.com/VENKATASUBBARAO13/github-action-runner-test) · [Linux](https://github.com/VENKATASUBBARAO13/linux-for-beginners) · [Python fundamentals](https://github.com/VENKATASUBBARAO13/python-fundamentals-programs) · [MySQL practice](https://github.com/VENKATASUBBARAO13/MySQL-30-Days-Student-Management-System)
+
+---
+
+## ◉ Education & professional development
+
+| Education | Details |
+| :--- | :--- |
+| **B.Tech — Computer Science and Engineering** | Amrita Sai Institute of Science and Technology, Paritala · 2022–2026 |
+| **Career direction** | Entry-level AWS Cloud Engineer, Cloud Support, Junior DevOps Engineer, Cloud Operations and SRE roles |
+
+**Learning & credentials:** Microsoft Azure Fundamentals · Microsoft Introduction to AI · Google — Innovating with Google Cloud AI · TCS iON Career Edge — Young Professional · Python Programming (GeeksforGeeks) · Tata Data Visualisation (Forage) · Tata GenAI Powered Data Analytics (Forage).
+
+---
+
+<p align="center"><strong>Let's connect and build something useful.</strong></p>
 <p align="center">
-  <a href="https://www.venkatasubbarao.online/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:venkatasubbarao1305@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.venkatasubbarao.online/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ventrapragada-venkata-subbarao/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:venkatasubbarao1305@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/VENKATASUBBARAO13?tab=repositories">GitHub Projects</a>
 </p>
-
----
-
-### About me
-
-I'm a 2026 B.Tech graduate in Computer Science and Engineering and an aspiring Cloud & DevOps Engineer. I enjoy building cloud infrastructure across AWS, Google Cloud and Microsoft Azure, automating deployments, and understanding how applications behave across networking, security, and monitoring layers.
-
-My repositories document hands-on projects and learning labs, from multi-tier AWS and GCP deployments, Azure learning labs and modular Terraform infrastructure to CI/CD pipelines and incident alerting.
-
-**Open to:** Junior Cloud Engineer · AWS Cloud Engineer · Cloud Support Engineer · Junior DevOps Engineer · Cloud Operations Engineer · Entry-Level SRE opportunities.
-
-### Technology stack
-
-<!-- Linked icons open relevant repositories. Unlinked icons represent ongoing practice. -->
-
-| Area | Tools & technologies |
-| :--- | :--- |
-| Cloud & infrastructure | [<img src="https://skillicons.dev/icons?i=aws" height="38" alt="AWS" />](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) [<img src="https://skillicons.dev/icons?i=terraform" height="38" alt="Terraform" />](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) [<img src="https://skillicons.dev/icons?i=gcp" height="38" alt="Google Cloud" />](https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment) [<img src="https://skillicons.dev/icons?i=azure" height="38" alt="Microsoft Azure" />](https://github.com/VENKATASUBBARAO13/azure-terraform-practice) |
-| CI/CD, build tools & GitOps | [<img src="https://skillicons.dev/icons?i=githubactions" height="38" alt="GitHub Actions" />](https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment) [<img src="https://skillicons.dev/icons?i=jenkins" height="38" alt="Jenkins" />](https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice) [<img src="https://skillicons.dev/icons?i=maven" height="38" alt="Maven" />](https://github.com/VENKATASUBBARAO13/maven-docker-multistage-aws-ec2) <img src="./assets/sonarqube.svg" height="38" width="38" alt="SonarQube" /> [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" height="38" width="38" alt="Argo CD" />](https://github.com/VENKATASUBBARAO13/argocd) |
-| Containers & orchestration | <img src="https://skillicons.dev/icons?i=docker" height="38" alt="Docker" /> [<img src="https://skillicons.dev/icons?i=kubernetes" height="38" alt="Kubernetes" />](https://github.com/VENKATASUBBARAO13/EKS-Terraform) |
-| Monitoring & observability | [<img src="https://skillicons.dev/icons?i=prometheus" height="38" alt="Prometheus" />](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) [<img src="https://skillicons.dev/icons?i=grafana" height="38" alt="Grafana" />](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) |
-| Systems & version control | [<img src="https://skillicons.dev/icons?i=linux" height="38" alt="Linux" />](https://github.com/VENKATASUBBARAO13/linux-for-beginners) [<img src="https://skillicons.dev/icons?i=bash" height="38" alt="Bash" />](https://github.com/VENKATASUBBARAO13/linux-for-beginners) [<img src="https://skillicons.dev/icons?i=git" height="38" alt="Git" />](https://github.com/VENKATASUBBARAO13/github-actions-tf-testing) [<img src="https://skillicons.dev/icons?i=github" height="38" alt="GitHub" />](https://github.com/VENKATASUBBARAO13?tab=repositories) |
-| Programming & databases | [<img src="https://skillicons.dev/icons?i=py" height="38" alt="Python" />](https://github.com/VENKATASUBBARAO13/python-fundamentals-programs) [<img src="https://skillicons.dev/icons?i=mysql" height="38" alt="MySQL" />](https://github.com/VENKATASUBBARAO13/MySQL-30-Days-Student-Management-System) [<img src="./assets/rds.svg" height="38" width="38" alt="Amazon RDS" />](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) |
-
-<sub>Click a linked technology icon to explore the corresponding project or practice repository.</sub>
-
----
-
-### Featured projects
-
-| Project | Focus |
-| :--- | :--- |
-| [AWS DevOps & Deployment Automation — FoodRush](https://github.com/VENKATASUBBARAO13/AWS-DevOps-Deployment-Automation) | Terraform infrastructure, automated builds, container deployment and monitoring. <br /> <sub>`Terraform` `GitHub Actions` `SonarQube` `ECR` `SSM` `Docker Compose`</sub> |
-| [GCP Full-Stack Cloud Deployment — PlayVault](https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment) | Full-stack deployment with regional load balancing and tested managed instance group scale-out. <br /> <sub>`Compute Engine` `MIG` `Cloud SQL` `VPC` `Nginx` `Flask`</sub> |
-| [AWS Serverless E-Commerce — CloudCart](https://github.com/VENKATASUBBARAO13/AWS-Serverless-Ecommerce-Project) | Serverless storefront, private origin and API integration. <br /> <sub>`S3` `CloudFront` `Lambda` `API Gateway` `DynamoDB` `Terraform`</sub> |
-| [Kubernetes E-Commerce Microservices Deployment](https://github.com/VENKATASUBBARAO13/kubernetes-ecommerce-microservices-deployment) | Automated AWS EKS infrastructure, container builds, GitOps deployment, metrics monitoring and centralized logging. <br /> <sub>`EKS` `Terraform` `Docker` `ECR` `GitHub Actions` `Argo CD` `RDS` `Prometheus` `Grafana` `EFK`</sub> |
-| [AWS E-Commerce Application Deployment](https://github.com/VENKATASUBBARAO13/AWS_PROJECT_FLIPKART_APPLICATION_WITH_RDS) | Application hosting, RDS connectivity, load balancing, HTTPS and cloud security. <br /> <sub>`EC2` `RDS` `ALB` `Route 53` `WAF`</sub> |
-| [Modular Three-Tier AWS Infrastructure](https://github.com/VENKATASUBBARAO13/Module-Three-Tier-Terraform-Project) | Reusable Terraform modules for networking, compute, database and environment separation. <br /> <sub>`Terraform` `VPC` `ASG` `RDS`</sub> |
-| [AWS EC2 Monitoring & Alerting](https://github.com/VENKATASUBBARAO13/AWS-EC2-Monitoring-and-Alerting-Project) | Infrastructure metrics, dashboards, alert rules and incident testing. <br /> <sub>`Prometheus` `Grafana` `CloudWatch` `PagerDuty`</sub> |
-| [AWS Full-Stack Web Application Deployment](https://github.com/VENKATASUBBARAO13/AWS-Full-Stack-Web-Application-Project) | Three-tier application architecture with frontend, backend and database layers. <br /> <sub>`VPC` `EC2` `ALB` `MySQL`</sub> |
-| [AWS EC2 Log Automation & S3 Archival](https://github.com/VENKATASUBBARAO13/AWS-EC2-Log-Automation-and-S3-Archival-Project) | Scheduled serverless log processing and centralized archival. <br /> <sub>`Lambda` `EventBridge` `CloudWatch Logs` `S3`</sub> |
-
-[Explore all repositories →](https://github.com/VENKATASUBBARAO13?tab=repositories)
-
----
-
-### Explore my profile
-
-<details>
-<summary><b>📄 Education &amp; Resume</b></summary>
-
-#### Education
-
-**B.Tech — Computer Science and Engineering**  
-Amrita Sai Institute of Science and Technology, Paritala, Andhra Pradesh  
-2022 – 2026
-
-#### Areas of interest
-
-Cloud infrastructure, DevOps automation, networking, security and observability.
-
-#### Target roles
-
-Junior Cloud Engineer · AWS Cloud Engineer (Entry-Level) · Cloud Support Engineer · Junior DevOps Engineer · Entry-Level SRE
-
-[View my portfolio](https://www.venkatasubbarao.online/) · [Connect on LinkedIn](https://www.linkedin.com/in/ventrapragada-venkata-subbarao/)
-
-</details>
-
-<details>
-<summary><b>☁️ AWS Cloud Infrastructure</b></summary>
-
-| Domain | Hands-on exposure |
-| :--- | :--- |
-| Compute & scaling | EC2, AMIs, launch templates, Auto Scaling Groups, Application Load Balancer, target groups, health checks |
-| Networking | VPC, CIDR, public/private subnets, multi-AZ design, route tables, Internet Gateway, NAT Gateway, bastion hosts, Route 53 |
-| Storage & databases | S3, RDS MySQL, DynamoDB |
-| Security | IAM roles and policies, security groups, ACM, HTTPS, AWS WAF, CloudFront origin access control |
-| Serverless & automation | Lambda, API Gateway, EventBridge, Python, Boto3 |
-| Observability | CloudWatch metrics, logs and alarms, Prometheus, Grafana, Node Exporter, Alertmanager, PagerDuty |
-
-</details>
-
-<details>
-<summary><b>☁️ Google Cloud &amp; Microsoft Azure</b></summary>
-
-AWS is my primary cloud platform. I am expanding my practical experience with Google Cloud and Azure through deployments and infrastructure labs.
-
-| Google Cloud repository | Hands-on focus |
-| :--- | :--- |
-| [PlayVault](https://github.com/VENKATASUBBARAO13/gcp-full-stack-cloud-deployment) | Compute Engine, VPC, regional load balancer, managed instance groups, Cloud SQL |
-| [GKE with Terraform](https://github.com/VENKATASUBBARAO13/gke-terraform-deployment) | Kubernetes, private worker nodes, Cloud NAT, Cloud Router, Artifact Registry |
-| [GCP Terraform practice](https://github.com/VENKATASUBBARAO13/gcp-terraform-practice) | Compute Engine and Cloud Storage |
-| [Cloud Run practice](https://github.com/VENKATASUBBARAO13/gcp-cloud-run-deployment) | Containerized Flask application for Cloud Run |
-| [GCP IAM practice](https://github.com/VENKATASUBBARAO13/gcp-iam-practice) | Identity and access management |
-
-| Azure repository | Hands-on focus |
-| :--- | :--- |
-| [AKS with Terraform](https://github.com/VENKATASUBBARAO13/aks-terraform-deployment) | Kubernetes, virtual networks and Linux administration VM |
-| [Azure Terraform practice](https://github.com/VENKATASUBBARAO13/azure-terraform-practice) | Virtual machines, VNet, NSG, VM Scale Sets, Application Gateway |
-| [Azure App Service](https://github.com/VENKATASUBBARAO13/azure-app-service-deployment) | Flask application and GitHub Actions workflow |
-| [Azure Functions](https://github.com/VENKATASUBBARAO13/azure-function-practice) | Python HTTP functions and deployment workflow |
-
-</details>
-
-<details>
-<summary><b>⚙️ DevOps &amp; CI/CD Practice</b></summary>
-
-These repositories document hands-on learning exercises and deployment workflows.
-
-| Repository | What I practiced |
-| :--- | :--- |
-| [Python Application Deployment](https://github.com/VENKATASUBBARAO13/aws-python-app-github-actions-deployment) | Terraform, GitHub Actions, public/private EC2 deployments, SSH, bastion host and SSM |
-| [GitHub Actions + Terraform](https://github.com/VENKATASUBBARAO13/github-actions-tf-testing) | Infrastructure automation workflows |
-| [GitHub OIDC](https://github.com/VENKATASUBBARAO13/testing-GitHub-OIDC) | Federated AWS authentication |
-| [Self-hosted GitHub Actions Runner](https://github.com/VENKATASUBBARAO13/github-action-runner-test) | Runner setup and workflow execution |
-| [Jenkins Controller–Agent](https://github.com/VENKATASUBBARAO13/Jenkins-controller-agent-practice) | Distributed builds, pipelines and troubleshooting |
-| [Apache Maven](https://github.com/VENKATASUBBARAO13/maven-docker-multistage-aws-ec2) | Build lifecycle, dependencies and Java application artifacts |
-| [Amazon EKS](https://github.com/VENKATASUBBARAO13/EKS-Terraform) | Kubernetes cluster upgrade notes |
-
-Additional practice: [Kubernetes](https://github.com/VENKATASUBBARAO13/Kubernetes-practice), [Argo CD](https://github.com/VENKATASUBBARAO13/argocd), [Maven Spring Boot deployment](https://github.com/VENKATASUBBARAO13/maven-springboot-aws-deployment).
-
-Also practicing Docker (Dockerfiles, images, containers and port mapping) and SonarQube code quality analysis.
-
-</details>
-
-<details>
-<summary><b>🎓 Certifications &amp; Learning</b></summary>
-
-- Microsoft Azure Fundamentals
-- Microsoft Introduction to AI
-- Google — Innovating with Google Cloud AI
-- TCS iON Career Edge – Young Professional
-- GeeksforGeeks — Python Programming
-- Tata Data Visualisation — Forage
-- Tata GenAI Powered Data Analytics — Forage
-
-</details>
-
-<details>
-<summary><b>🎯 Current Focus</b></summary>
-
-- Modular and reusable AWS, GCP and Azure infrastructure with Terraform.
-- Automated build and deployment workflows using Jenkins and GitHub Actions.
-- Docker containerization, Kubernetes (EKS, GKE and AKS) and GitOps with Argo CD.
-- Secure cloud networking, IAM and infrastructure troubleshooting.
-- Monitoring, alerting and practical cloud operations.
-
-</details>
-
----
-
-<p align="center">
-  <sub>Building practical cloud infrastructure, one project at a time.</sub>
-</p>
+<p align="center"><sub>Build intentionally · Automate thoughtfully · Monitor continuously</sub></p>
